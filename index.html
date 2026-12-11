@@ -1,217 +1,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AWATI COMPUTER</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
-            color: #222;
-        }
-
-        header {
-            background: #111;
-            color: white;
-            text-align: center;
-            padding: 25px 15px;
-        }
-
-        header h1 {
-            font-size: 32px;
-        }
-
-        header p {
-            margin-top: 8px;
-            color: #ddd;
-        }
-
-        nav {
-            background: #222;
-            text-align: center;
-            padding: 12px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 10px;
-            font-size: 15px;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 50px 20px;
-            background: white;
-        }
-
-        .hero h2 {
-            font-size: 30px;
-            margin-bottom: 12px;
-        }
-
-        .hero p {
-            font-size: 17px;
-            margin-bottom: 25px;
-        }
-
-        .button {
-            display: inline-block;
-            background: #111;
-            color: white;
-            padding: 13px 22px;
-            text-decoration: none;
-            border-radius: 8px;
-        }
-
-        .section {
-            padding: 35px 20px;
-            max-width: 1000px;
-            margin: auto;
-            text-align: center;
-        }
-
-        .section h2 {
-            margin-bottom: 25px;
-        }
-
-        .cards {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            justify-content: center;
-        }
-
-        .card {
-            background: white;
-            padding: 25px 15px;
-            width: 220px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px #ccc;
-        }
-
-        .card h3 {
-            margin-bottom: 10px;
-        }
-
-        footer {
-            background: #111;
-            color: white;
-            text-align: center;
-            padding: 25px 15px;
-            margin-top: 20px;
-        }
-
-        @media (max-width: 600px) {
-            header h1 {
-                font-size: 26px;
-            }
-
-            nav a {
-                display: inline-block;
-                margin: 5px;
-            }
-
-            .hero h2 {
-                font-size: 25px;
-            }
-
-            .card {
-                width: 100%;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AWATI COMPUTERS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6f9;color:#222}
+header{background:#101d36;color:white;text-align:center;padding:25px 12px}
+header h1{margin:0;font-size:30px}
+nav{background:#20365c;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+.hero{background:linear-gradient(120deg,#15294b,#2874a6);color:white;text-align:center;padding:50px 15px}
+.hero h2{font-size:30px}
+.section{padding:30px 15px;max-width:1100px;margin:auto}
+.section h2{text-align:center;color:#14294b;margin-bottom:25px}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.category,.product{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 12px #0002;text-align:center;padding-bottom:15px}
+.category img,.product img{width:100%;height:180px;object-fit:cover}
+.category h3,.product h3{margin:14px 10px 8px}
+button,.product a,.contact a{display:inline-block;background:#087bdb;color:white;border:0;border-radius:6px;padding:11px 17px;margin:8px;text-decoration:none;cursor:pointer}
+.product p{padding:0 12px;color:#555}
+.price{color:#087b45!important;font-weight:bold}
+#gallery{display:none}
+.contact{background:#e5edf7;text-align:center;padding:35px 15px}
+.contact p{line-height:1.8}
+footer{background:#101d36;color:white;text-align:center;padding:18px}
+@media(max-width:500px){header h1{font-size:25px}.hero h2{font-size:24px}nav a{display:inline-block;margin:6px}}
+</style>
 </head>
-
 <body>
 
-<header>
-    <h1>AWATI COMPUTER</h1>
-    <p>Computer Sales & Repair Services</p>
+<header id="home">
+<h1>AWATI COMPUTERS</h1>
+<p>Computer Sales, Services & Repairing</p>
 </header>
 
 <nav>
-    <a href="#home">Home</a>
-    <a href="#products">Products</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#categories">Products</a>
+<a href="#contact">Contact</a>
 </nav>
 
-<section class="hero" id="home">
-    <h2>Welcome to AWATI COMPUTER</h2>
-owner:RIZWAN AWATI
-mobile:9902415377
-watsApp:8123043115
-    <p>Your trusted place for computers, laptops, printers and CCTV.</p>
-    <a class="button" href="#contact">Contact Us</a>
+<section class="hero">
+<h2>Welcome to AWATI COMPUTERS</h2>
+<p>Your trusted destination for computers and accessories.</p>
+<p>Sales | Services | Repairing</p>
 </section>
 
-<section class="section" id="products">
-    <h2>Our Products</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>💻 Laptops</h3>
-            <p>New and reliable laptops.</p>
-        </div>
-
-        <div class="card">
-            <h3>🖥️ Computers</h3>
-            <p>Desktop computers and accessories.</p>
-        </div>
-
-        <div class="card">
-            <h3>🖨️ Printers</h3>
-            <p>Printers and printing solutions.</p>
-        </div>
-
-        <div class="card">
-            <h3>📷 CCTV</h3>
-            <p>CCTV cameras and installation.</p>
-        </div>
-    </div>
+<section class="section" id="categories">
+<h2>Our Product Categories</h2>
+<div class="categories">
+<div class="category">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600" alt="Laptop">
+<h3>Laptops</h3>
+<button onclick="showProducts('laptops')">View Products</button>
+</div>
+<div class="category">
+<img src="https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600" alt="Computer">
+<h3>Computers</h3>
+<button onclick="showProducts('computers')">View Products</button>
+</div>
+<div class="category">
+<img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=600" alt="Printer">
+<h3>Printers</h3>
+<button onclick="showProducts('printers')">View Products</button>
+</div>
+<div class="category">
+<img src="https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?w=600" alt="CCTV">
+<h3>CCTV Cameras</h3>
+<button onclick="showProducts('cctv')">View Products</button>
+</div>
+</div>
 </section>
 
-<section class="section" id="services">
-    <h2>Our Services</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>🔧 Laptop Repair</h3>
-            <p>Repair and maintenance.</p>
-        </div>
-
-        <div class="card">
-            <h3>🖨️ Printer Repair</h3>
-            <p>Printer repair and servicing.</p>
-        </div>
-
-        <div class="card">
-            <h3>🛠️ Computer Repair</h3>
-            <p>Desktop troubleshooting and repair.</p>
-        </div>
-    </div>
+<section class="section" id="gallery">
+<h2 id="galleryTitle">Our Products</h2>
+<button onclick="hideProducts()">← Back to Categories</button>
+<div class="products" id="productList"></div>
 </section>
 
-<section class="section" id="contact">
-    <h2>Contact AWATI COMPUTER</h2>
-    <p>Ram Mandir Road, Opp. Chotulal Sweet</p>
-    <p>SDR Plaza, Shop No. 02</p>
-    <br>
-    <a class="button" href="tel:+910000000000">Call Us</a>
+<section class="contact" id="contact">
+<h2>Contact AWATI COMPUTERS</h2>
+<p>
+<strong>Owner:</strong> RIZWAN AWATI<br>
+<strong>WhatsApp:</strong> 8123043115<br>
+<strong>Call:</strong> 9902415377<br>
+<strong>Address:</strong> Ram Mandir Road, Opp. Chotulal Sweet, SDR Plaza, Shop No. 02
+</p>
+<a href="https://wa.me/918123043115" target="_blank">WhatsApp Us</a>
+<a href="tel:+919902415377">Call Us</a>
 </section>
 
 <footer>
-    <p>© 2026 AWATI COMPUTER. All Rights Reserved.</p>
+<p>© 2026 AWATI COMPUTERS. All Rights Reserved.</p>
 </footer>
 
+<script>
+const products={
+laptops:[
+["Business Laptop","For office, study and daily work.","35,000","https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600"],
+["Performance Laptop","For multitasking and professional use.","55,000","https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600"],
+["Slim Laptop","Lightweight laptop for everyday use.","42,000","https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600"]
+],
+computers:[
+["Desktop Computer","Desktop setup for home and office.","30,000","https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600"],
+["Office PC","Reliable computer for office tasks.","25,000","https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600"],
+["Gaming PC","High-performance desktop setup.","65,000","https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600"]
+],
+printers:[
+["Ink Tank Printer","For home and office printing.","12,000","https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?w=600"],
+["Laser Printer","Fast printing for office work.","15,000","https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=600"],
+["Multifunction Printer","Print, scan and copy.","18,000","https://images.unsplash.com/photo-1563213126-a4273aed2016?w=600"]
+],
+cctv:[
+["Indoor CCTV Camera","For indoor security monitoring.","1,500","https://images.unsplash.com/photo-1557324232-b8917d3c3dcb?w=600"],
+["Outdoor CCTV Camera","For outdoor security.","2,500","https://images.unsplash.com/photo-1558008258-3256797b43f3?w=600"],
+["Security Camera System","Multiple camera security setup.","8,000","https://images.unsplash.com/photo-1557597774-9d273605dfa9?w=600"]
+]
+};
+
+function showProducts(category){
+const gallery=document.getElementById("gallery");
+const list=document.getElementById("productList");
+const names={laptops:"Laptops",computers:"Computers",printers:"Printers",cctv:"CCTV Cameras"};
+document.getElementById("galleryTitle").textContent=names[category];
+list.innerHTML="";
+products[category].forEach(p=>{
+const msg=encodeURIComponent("Hello AWATI COMPUTERS, I am interested in "+p[0]);
+list.innerHTML+=`
+<div class="product">
+<img src="${p[3]}" alt="${p[0]}">
+<h3>${p[0]}</h3>
+<p>${p[1]}</p>
+<p class="price">Sample price: ₹${p[2]}</p>
+<a href="https://wa.me/918123043115?text=${msg}" target="_blank">Enquire on WhatsApp</a>
+</div>`;
+});
+gallery.style.display="block";
+document.getElementById("categories").style.display="none";
+gallery.scrollIntoView({behavior:"smooth"});
+}
+
+function hideProducts(){
+document.getElementById("gallery").style.display="none";
+document.getElementById("categories").style.display="block";
+document.getElementById("categories").scrollIntoView({behavior:"smooth"});
+}
+</script>
 </body>
-</html>
+</html>s
